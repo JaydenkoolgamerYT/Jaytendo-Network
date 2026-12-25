@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="./Jaytendo.webp" alt="JayTendo Network" width="100%">
+  <img src="https://raw.githubusercontent.com/JaydenkoolgamerYT/Jaytendo-Network/main/Jaytendo.webp" alt="JayTendo Network logo" width="100%">
 </p>
 
 <h1 align="center">🚧 COMING SOON 🚧</h1>
